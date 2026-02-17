@@ -1,0 +1,2 @@
+C:\Users\dgab-\source\repos\AirportSystemWinForms\AirportSystemWinForms\x64\Debug\AirportSystemWinForms.vcxproj.AssemblyReference.cache
+C:\Users\dgab-\OneDrive\Desktop\откат\AirportSystemWinForms\AirportSystemWinForms\x64\Debug\AirportSystemWinForms.vcxproj.AssemblyReference.cache

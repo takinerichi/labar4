@@ -1,0 +1,15 @@
+﻿C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(548,5): warning MSB8028: промежуточный каталог (x64\Debug\) содержит файлы, которые используются совместно с другим проектом (AirportSystemWinForms.vcxproj).  Это может привести к ошибкам очистки и перестроения.
+  Airport.cpp
+  BuyTicketForm.cpp
+  main.cpp
+  MainForm.cpp
+  PassengerInfoForm.cpp
+  ServiceClass.cpp
+  Tariff.cpp
+  TariffForm.cpp
+  Ticket.cpp
+  Validation.cpp
+  .NETFramework,Version=v4.7.2.AssemblyAttributes.cpp
+  Создание кода...
+  Airport.obj : обнаружен модуль MSIL; для MSIL последовательная компоновка отключена; выполняется полная компоновка
+  AirportSystemWinForms.vcxproj -> C:\Users\dgab-\OneDrive\Desktop\откат\AirportSystemWinForms\x64\Debug\4 laba.exe
